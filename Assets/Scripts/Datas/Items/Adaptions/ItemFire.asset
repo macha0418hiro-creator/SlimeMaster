@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6be843c1fe7e9c4186ef9b05a1e5065, type: 3}
+  m_Name: ItemFire
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemId: 002
+  itemName: "\u30D5\u30A1\u30A4\u30A2\u30ED\u30FC\u30BA"
+  icon: {fileID: 1362952676073931479, guid: 162a987278f170b4683e66808efdc29a, type: 3}
+  description: "\u708E\u306E\u3088\u3046\u306A\u8F1D\u304D\u3068\u71B1\u3092\u767A\u3059\u308B\u690D\u7269"
+  itemType: 0
+  buyPrice: 300
+  sellPrice: 100
+  targetElement: 3
+  addAdaptationValue: 5
+  thresholdValue: 50
+  nextForm: {fileID: 11400000, guid: 897c02baef8ecc84a8e6e3604e394ba3, type: 2}

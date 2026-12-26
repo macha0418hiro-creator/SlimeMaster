@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e3becee326eb5b4baf1c831207a0793, type: 3}
+  m_Name: CropWater
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "\u30D0\u30D6\u30EB\u30D5\u30E9\u30EF\u30FC"
+  seedItem: {fileID: 11400000, guid: 369401e3a79f9064b96d644b67bb81fb, type: 2}
+  seedIcon: {fileID: 5774506809615752826, guid: 722b9436796d9d347a9cbd0747b60c8a, type: 3}
+  growingSprite: {fileID: 5774506809615752826, guid: 722b9436796d9d347a9cbd0747b60c8a, type: 3}
+  harvestSprite: {fileID: -7118047935633104959, guid: 722b9436796d9d347a9cbd0747b60c8a, type: 3}
+  harvestItem: {fileID: 11400000, guid: d2b5c51bf1ef73342aff8f223b9a6f6c, type: 2}
+  harvestAmount: 1
+  growTimeSeconds: 60

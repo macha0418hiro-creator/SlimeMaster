@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e6291d3a6faf2f4d89efaae9c3472b9, type: 3}
+  m_Name: FormPoison
+  m_EditorClassIdentifier: Assembly-CSharp::SlimeForm
+  formId: 002
+  formName: "\u30DD\u30A4\u30BA\u30F3\u30B9\u30E9\u30A4\u30E0"
+  formSprite: {fileID: -3939376860370805099, guid: 558c033be981c4a468c682d7e7f7618f, type: 3}
+  damageSprite: {fileID: -8768061209403472623, guid: 558c033be981c4a468c682d7e7f7618f, type: 3}
+  resistSprite: {fileID: -7461818642000134256, guid: 558c033be981c4a468c682d7e7f7618f, type: 3}
+  weakSprite: {fileID: 8929984601087908935, guid: 558c033be981c4a468c682d7e7f7618f, type: 3}
+  element: 2
+  resistElement: 5
+  weakElement: 6
+  description: "\u6BD2\u3092\u3082\u3063\u305F\u30B9\u30E9\u30A4\u30E0\n\u751F\u606F\u5730\u306B\u3088\u3063\u3066\u6BD2\u306E\u6027\u8CEA\u304C\u7570\u306A\u308B"
+  baseHp: 100
+  baseAttack: 15
+  baseDefense: 10
+  hpGrowthPerLevel: 10
+  attackGrowthPerLevel: 3
+  defenseGrowthPerLevel: 2
+  skillList:
+  - {fileID: 11400000, guid: 6b963b6b9bcdb534d9ee1a3e698f138d, type: 2}
+  - {fileID: 11400000, guid: 3ef63cc55427d99458e48f3d0992147a, type: 2}
+  rewardGold: 100
+  rewardItem: {fileID: 11400000, guid: 7dbbedd48219c4c459eb7d2cb1054b15, type: 2}
+  minRewardItemCount: 1
+  maxRewardItemCount: 3

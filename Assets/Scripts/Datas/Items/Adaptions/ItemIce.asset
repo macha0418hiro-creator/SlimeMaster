@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6be843c1fe7e9c4186ef9b05a1e5065, type: 3}
+  m_Name: ItemIce
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemId: 006
+  itemName: "\u30A2\u30A4\u30B9\u30AF\u30EA\u30FC\u30E0"
+  icon: {fileID: -7103618137540867988, guid: 920071a02cdb73045b3ce84cdbdd7361, type: 3}
+  description: "\u51B7\u305F\u304F\u3066\u304A\u3044\u3057\u3044"
+  itemType: 0
+  buyPrice: 400
+  sellPrice: 200
+  targetElement: 7
+  addAdaptationValue: 10
+  thresholdValue: 60
+  nextForm: {fileID: 11400000, guid: e493ab28018661f4d97905c6807d9b4f, type: 2}

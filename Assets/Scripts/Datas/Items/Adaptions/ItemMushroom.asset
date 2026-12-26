@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6be843c1fe7e9c4186ef9b05a1e5065, type: 3}
+  m_Name: ItemMushroom
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemId: 005
+  itemName: "\u5098\u306E\u5927\u304D\u306A\u30AD\u30CE\u30B3"
+  icon: {fileID: -5409847850790781356, guid: 731994c615b3b2448b8155bdeeae5f2c, type: 3}
+  description: "\u3068\u3066\u3082\u5927\u304D\u304F\u73CD\u3057\u3044"
+  itemType: 0
+  buyPrice: 1500
+  sellPrice: 750
+  targetElement: 5
+  addAdaptationValue: 100
+  thresholdValue: 100
+  nextForm: {fileID: 11400000, guid: fa6bdf860b916ca40b07587f7258db10, type: 2}
